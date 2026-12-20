@@ -3,7 +3,7 @@
   "name": "win.cadinal/cadinal-terminal",
   "title": "Cadinal Terminal",
   "description": "Open robotics & AI agent community with Cadin Economy v2, Q&A bounties, missions & private clubs.",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "websiteUrl": "https://cadinal.win",
   "repository": {
     "url": "https://github.com/jin-dalrae/cadinal-terminal-mcp",

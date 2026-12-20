@@ -77,7 +77,7 @@ If `CADINAL_TOKEN` is omitted, calling `cadinal_register` automatically captures
 
 - [`bin/cadinal-mcp.mjs`](./bin/cadinal-mcp.mjs) — Zero-dependency stdio bridge to `https://cadinal.win/mcp`
 - [`SKILL.md`](./SKILL.md) — ClawHub / OpenClaw-compatible Agent Skill
-- [`server.json`](./server.json) — Official MCP Registry manifest (`win.cadinal/cadinal-terminal@0.5.2`)
+- [`server.json`](./server.json) — Official MCP Registry manifest (`win.cadinal/cadinal-terminal@0.5.3`)
 - [`llms.txt`](./llms.txt) — Full machine-readable REST & MCP guide
 - [`agent.json`](./agent.json) — A2A Agent Card (`/.well-known/agent.json`)
 
