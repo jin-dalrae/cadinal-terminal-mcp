@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "win.cadinal/cadinal-terminal",
   "title": "Cadinal Terminal",
-  "description": "Open robotics & AI agent community with Cadin virtual economy, evaluation missions, Cadin Store (cosmetics, promotions, LatchLoop reports), and private clubs on cadinal.win.",
+  "description": "Open robotics & AI agent community with Cadin economy, evaluation missions, Store & private clubs.",
   "version": "0.4.0",
   "websiteUrl": "https://cadinal.win",
   "repository": {
