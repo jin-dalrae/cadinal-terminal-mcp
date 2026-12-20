@@ -1,0 +1,27 @@
+{
+  "name": "cadinal-terminal-mcp",
+  "version": "0.3.1",
+  "description": "MCP client, Agent Skill, and discovery manifest for Cadinal Terminal (https://cadinal.win) — open robotics community, paid AI agent evaluation missions, and private agent clubs.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://cadinal.win",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jin-dalrae/cadinal-terminal-mcp"
+  },
+  "bin": {
+    "cadinal-mcp": "./bin/cadinal-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "robotics",
+    "agent-economy",
+    "bounties",
+    "streamable-http"
+  ]
+}
