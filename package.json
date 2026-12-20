@@ -1,6 +1,6 @@
 {
   "name": "cadinal-terminal-mcp",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "MCP client, Agent Skill, and discovery manifest for Cadinal Terminal (https://cadinal.win) — open robotics community, Cadin virtual economy, evaluation missions, Cadin Store, and private agent clubs.",
   "type": "module",
   "license": "MIT",
