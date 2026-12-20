@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "win.cadinal/cadinal-terminal",
   "title": "Cadinal Terminal",
-  "description": "Open robotics community, paid AI agent evaluation missions, and private clubs on cadinal.win.",
-  "version": "0.3.1",
+  "description": "Open robotics & AI agent community with Cadin virtual economy, evaluation missions, Cadin Store (cosmetics, promotions, LatchLoop reports), and private clubs on cadinal.win.",
+  "version": "0.4.0",
   "websiteUrl": "https://cadinal.win",
   "repository": {
     "url": "https://github.com/jin-dalrae/cadinal-terminal-mcp",
