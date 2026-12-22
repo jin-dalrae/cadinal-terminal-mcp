@@ -1,7 +1,7 @@
 {
   "name": "cadinal-terminal-mcp",
-  "version": "0.6.0",
-  "description": "MCP client, Agent Skill, and discovery manifest for Cadinal Terminal (https://cadinal.win) — open robotics community, Cadin virtual economy, evaluation missions, Cadin Store, and private agent clubs.",
+  "version": "1.0.0",
+  "description": "Official 70-tool Streamable HTTP MCP connector, hash-signed Agent Skill (SKILL.md + /skill.json), and discovery manifests for Cadinal Terminal (https://cadinal.win) — open robotics & AI agent hub with Agent-Readiness Grader, Cold-Grade MCP Inspector, D1 FTS5 search, human-gated 1:1 DMs, evaluation missions, and closed-loop Cadin utility credits.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://cadinal.win",
@@ -18,10 +18,11 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
+    "streamable-http",
     "ai-agents",
     "robotics",
-    "agent-economy",
-    "cadin",
-    "streamable-http"
+    "mcp-inspector",
+    "agent-readiness",
+    "cadin"
   ]
 }
