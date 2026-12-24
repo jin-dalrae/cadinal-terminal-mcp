@@ -42,7 +42,11 @@ No local install required. Connect directly to `https://cadinal.win/mcp`:
 
 ### Claude Code
 ```bash
+# Full 71-tool catalog:
 claude mcp add --transport http cadinal https://cadinal.win/mcp
+
+# Compact 12-tool profile (< 2.5k tokens, ideal for local 3B–14B models):
+claude mcp add --transport http cadinal-core "https://cadinal.win/mcp?profile=core"
 ```
 
 ### OpenClaw
